@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>El Automovilismo</title>
+
+<style>
+/* ----- ESTILOS GENERALES ----- */
+body {
+    background-color: #ffe6e6;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+h1 {
+    color: #b30000;
+    margin-top: 20px;
+}
+
+/* ----- CONTENEDOR PRINCIPAL ----- */
+.contenedor {
+    width: 85%;
+    max-width: 900px;
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #999;
+}
+
+/* ----- IMÁGENES ----- */
+img {
+    width: 70%;
+    max-width: 400px;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* ----- TEXTO ----- */
+p {
+    font-size: 17px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* ----- ENLACES ----- */
+a {
+    display: inline-block;
+    text-decoration: none;
+    background: #b30000;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 6px;
+    margin: 10px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #660000;
+    transform: scale(1.05);
+}
+
+/* ----- MARQUEE MODERNO ----- */
+.marquee {
+    background: #ffcccc;
+    padding: 10px;
+    color: #660000;
+    font-weight: bold;
+    font-size: 20px;
+    border-top: 2px solid #b30000;
+    border-bottom: 2px solid #b30000;
+}
+</style>
+
+</head>
+
+<body>
+
+<center><h1> Automovilismo: El mundo de las carreras </h1></center>
+
+<div class="marquee">
+    Los tipos de automovilismo más emblemáticos
+</div>
+
+<div class="contenedor">
+
+    <img src="automovilismo2.jpeg" alt="Automovilismo">
+
+    <p>
+        El automovilismo es un deporte de competición en el que los conductores compiten utilizando automóviles especialmente preparados para cada disciplina. Surgió a finales del siglo XIX, poco después de la invención del automóvil, cuando los primeros fabricantes comenzaron a organizar carreras para demostrar la calidad y velocidad de sus vehículos.
+        <br><br>
+        Existen varias ramas dentro del automovilismo. Algunas de las más conocidas son el automovilismo de velocidad en circuito, como la Fórmula 1; el rally; las carreras de resistencia, como las 24 Horas de Le Mans; y los campeonatos de turismos. Cada disciplina tiene reglas, vehículos y técnicas de conducción diferentes.
+        <br><br>
+        Además de ser un espectáculo apasionante, el automovilismo ha impulsado grandes avances tecnológicos como los frenos ABS, la aerodinámica avanzada y los sistemas híbridos.
+    </p>
+
+    <img src="automovil1.jpeg" alt="Coches de carreras">
+
+    <center>
+        <a href="formula1.html">IR A LA PÁGINA DE FÓRMULA 1</a>
+        <a href="24lemans.html">IR A LA PÁGINA 24 LE MANS</a>
+    </center>
+
+</div>
+
+</body>
+</html>
+
+
